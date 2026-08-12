@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+PyJWT
+passlib
+bcrypt
+python-multipart
+httpx
+cachetools
+celery
+redis
+locust
+email-validator
+APScheduler
